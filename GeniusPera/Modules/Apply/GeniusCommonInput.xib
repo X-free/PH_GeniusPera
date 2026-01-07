@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view autoresizesSubviews="NO" clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="iN0-l3-epB" customClass="GeniusCommonInput">
+            <rect key="frame" x="0.0" y="0.0" width="399" height="40"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="please input" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Jvm-ZK-dao">
+                    <rect key="frame" x="8" y="0.0" width="351" height="40"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="40" id="FZI-lZ-06w"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                    <textInputTraits key="textInputTraits"/>
+                </textField>
+                <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="minerow" translatesAutoresizingMaskIntoConstraints="NO" id="COD-WB-9qf">
+                    <rect key="frame" x="366" y="8" width="24" height="24"/>
+                </imageView>
+                <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="AIK-go-wfV">
+                    <rect key="frame" x="0.0" y="0.0" width="399" height="40"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="1"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal">
+                        <color key="titleColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </state>
+                    <connections>
+                        <action selector="geniusControlTap:" destination="iN0-l3-epB" eventType="touchUpInside" id="hoZ-FR-mU5"/>
+                    </connections>
+                </button>
+            </subviews>
+            <color key="backgroundColor" red="0.96078431372549022" green="0.96078431372549022" blue="0.96078431372549022" alpha="0.84705883260000003" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="COD-WB-9qf" secondAttribute="trailing" constant="9" id="2zz-tp-d0I"/>
+                <constraint firstItem="Jvm-ZK-dao" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="8" id="40x-UO-xVS"/>
+                <constraint firstAttribute="bottom" secondItem="AIK-go-wfV" secondAttribute="bottom" id="8h0-DK-QQr"/>
+                <constraint firstItem="AIK-go-wfV" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="Tb5-4t-fa3"/>
+                <constraint firstItem="Jvm-ZK-dao" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="X7O-R3-tRy"/>
+                <constraint firstItem="AIK-go-wfV" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="Ye1-Fm-jGD"/>
+                <constraint firstItem="COD-WB-9qf" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="Zvf-ON-fed"/>
+                <constraint firstAttribute="trailing" secondItem="Jvm-ZK-dao" secondAttribute="trailing" constant="40" id="gpg-q5-iSv"/>
+                <constraint firstAttribute="trailing" secondItem="AIK-go-wfV" secondAttribute="trailing" id="kN5-3t-Ydz"/>
+                <constraint firstAttribute="bottom" secondItem="Jvm-ZK-dao" secondAttribute="bottom" id="kqc-O0-1hK"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <userDefinedRuntimeAttributes>
+                <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                    <integer key="value" value="10"/>
+                </userDefinedRuntimeAttribute>
+            </userDefinedRuntimeAttributes>
+            <connections>
+                <outlet property="geniusControl" destination="AIK-go-wfV" id="omL-hm-XlN"/>
+                <outlet property="geniusField" destination="Jvm-ZK-dao" id="bXu-Wo-N6Q"/>
+                <outlet property="geniusRow" destination="COD-WB-9qf" id="Jvf-g5-cvj"/>
+            </connections>
+            <point key="canvasLocation" x="72.51908396946564" y="-19.014084507042256"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="minerow" width="24" height="24"/>
+    </resources>
+</document>

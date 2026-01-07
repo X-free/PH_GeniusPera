@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="GeniusLoginView">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="highbg" translatesAutoresizingMaskIntoConstraints="NO" id="f41-QE-AGc">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                </imageView>
+                <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Enter mobile number" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="gnC-ZJ-6v2">
+                    <rect key="frame" x="16" y="264" width="361" height="50"/>
+                    <color key="backgroundColor" red="0.96078431372549022" green="0.96078431372549022" blue="0.96078431372549022" alpha="0.84705883264541626" colorSpace="custom" customColorSpace="sRGB"/>
+                    <rect key="contentStretch" x="1" y="0.0" width="1" height="1"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="50" id="gdM-bV-8EB"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                    <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                            <integer key="value" value="8"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </textField>
+                <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="code verification" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="LmL-n4-dWZ">
+                    <rect key="frame" x="16" y="338" width="361" height="50"/>
+                    <color key="backgroundColor" red="0.96078431369999995" green="0.96078431369999995" blue="0.96078431369999995" alpha="0.84705883260000003" colorSpace="custom" customColorSpace="sRGB"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                    <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                            <integer key="value" value="8"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </textField>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DYn-s7-gys">
+                    <rect key="frame" x="285" y="347" width="67" height="32"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                    <color key="tintColor" red="0.16078430414199829" green="0.65098041296005249" blue="0.019607843831181526" alpha="0.84705883264541626" colorSpace="custom" customColorSpace="sRGB"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal" title="Get code">
+                        <color key="titleColor" red="1" green="0.45490196078431372" blue="0.16470588235294117" alpha="0.84705883260000003" colorSpace="custom" customColorSpace="sRGB"/>
+                    </state>
+                    <connections>
+                        <action selector="geniusGetCodeClick:" destination="iN0-l3-epB" eventType="touchUpInside" id="IXZ-Tp-u5H"/>
+                    </connections>
+                </button>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="t3O-4y-J4H">
+                    <rect key="frame" x="16" y="445" width="361" height="56"/>
+                    <color key="backgroundColor" red="1" green="0.81176471710205078" blue="0.29019612073898315" alpha="0.84705883264541626" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="56" id="7kf-q9-2bp"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                    <color key="tintColor" red="0.20000001788139343" green="0.20000001788139343" blue="0.20000001788139343" alpha="0.84705883264541626" colorSpace="custom" customColorSpace="sRGB"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal" title="Login"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                            <integer key="value" value="8"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="geniusLoginClick:" destination="iN0-l3-epB" eventType="touchUpInside" id="s83-q1-Bre"/>
+                    </connections>
+                </button>
+                <stackView opaque="NO" contentMode="scaleToFill" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="53H-Uf-VbO">
+                    <rect key="frame" x="34.666666666666657" y="525" width="324" height="29"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" selected="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Mt5-Y2-RfB">
+                            <rect key="frame" x="0.0" y="0.0" width="199" height="29"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <color key="tintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" title=" I Have read and agree to the" image="geniuscheck0">
+                                <color key="titleColor" red="0.19607841968536377" green="0.20392158627510071" blue="0.21176469326019287" alpha="0.84705883260000003" colorSpace="custom" customColorSpace="sRGB"/>
+                            </state>
+                            <state key="selected" title="I Have read and agree to the" image="geniuscheck1">
+                                <color key="titleColor" red="0.19607841968536377" green="0.20392158627510071" blue="0.21176469326019287" alpha="0.84705883260000003" colorSpace="custom" customColorSpace="sRGB"/>
+                            </state>
+                            <connections>
+                                <action selector="geniusOptionClick:" destination="iN0-l3-epB" eventType="touchUpInside" id="af4-Ft-Ijq"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="s27-rX-4jV">
+                            <rect key="frame" x="202" y="0.0" width="122" height="29"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <color key="tintColor" red="1" green="0.4549019608" blue="0.1647058824" alpha="0.84705883260000003" colorSpace="custom" customColorSpace="sRGB"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" title="Privacy Agreement"/>
+                            <connections>
+                                <action selector="geniusPrivacyClick:" destination="iN0-l3-epB" eventType="touchUpInside" id="SeO-VN-IGc"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                </stackView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="iZt-wk-5Ll">
+                    <rect key="frame" x="179" y="603" width="35" height="33"/>
+                    <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal" title="voz?">
+                        <color key="titleColor" red="1" green="0.4549019608" blue="0.1647058824" alpha="0.84705883260000003" colorSpace="custom" customColorSpace="sRGB"/>
+                    </state>
+                    <connections>
+                        <action selector="geniusVOZRequest:" destination="iN0-l3-epB" eventType="touchUpInside" id="NhT-9g-CwP"/>
+                    </connections>
+                </button>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="t3O-4y-J4H" firstAttribute="leading" secondItem="LmL-n4-dWZ" secondAttribute="leading" id="5by-gg-n9q"/>
+                <constraint firstItem="f41-QE-AGc" firstAttribute="trailing" secondItem="vUN-kp-3ea" secondAttribute="trailing" id="73L-Y4-YqP"/>
+                <constraint firstItem="53H-Uf-VbO" firstAttribute="top" secondItem="t3O-4y-J4H" secondAttribute="bottom" constant="24" id="95B-6E-A7z"/>
+                <constraint firstItem="53H-Uf-VbO" firstAttribute="centerX" secondItem="f41-QE-AGc" secondAttribute="centerX" id="De9-ei-fDF"/>
+                <constraint firstItem="gnC-ZJ-6v2" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="264" id="FOd-YS-Nb1"/>
+                <constraint firstAttribute="bottom" secondItem="f41-QE-AGc" secondAttribute="bottom" id="GoC-L2-ftW"/>
+                <constraint firstItem="t3O-4y-J4H" firstAttribute="top" secondItem="LmL-n4-dWZ" secondAttribute="bottom" constant="57" id="LwU-aF-mMd"/>
+                <constraint firstItem="gnC-ZJ-6v2" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="16" id="NYb-FI-GBa"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="gnC-ZJ-6v2" secondAttribute="trailing" constant="16" id="Sg6-V3-Ijb"/>
+                <constraint firstItem="iZt-wk-5Ll" firstAttribute="centerX" secondItem="f41-QE-AGc" secondAttribute="centerX" id="Tq3-5r-3ea"/>
+                <constraint firstItem="t3O-4y-J4H" firstAttribute="trailing" secondItem="LmL-n4-dWZ" secondAttribute="trailing" id="VPn-J8-srf"/>
+                <constraint firstItem="LmL-n4-dWZ" firstAttribute="height" secondItem="gnC-ZJ-6v2" secondAttribute="height" id="VlN-Jy-xrF"/>
+                <constraint firstItem="DYn-s7-gys" firstAttribute="centerY" secondItem="LmL-n4-dWZ" secondAttribute="centerY" id="Xnb-RP-xQO"/>
+                <constraint firstItem="LmL-n4-dWZ" firstAttribute="trailing" secondItem="gnC-ZJ-6v2" secondAttribute="trailing" id="dNR-Yg-4xL"/>
+                <constraint firstItem="f41-QE-AGc" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="f87-8R-hma"/>
+                <constraint firstItem="LmL-n4-dWZ" firstAttribute="leading" secondItem="gnC-ZJ-6v2" secondAttribute="leading" id="fRu-y3-DEh"/>
+                <constraint firstItem="LmL-n4-dWZ" firstAttribute="top" secondItem="gnC-ZJ-6v2" secondAttribute="bottom" constant="24" id="hnj-ZU-uNA"/>
+                <constraint firstItem="iZt-wk-5Ll" firstAttribute="top" secondItem="53H-Uf-VbO" secondAttribute="bottom" constant="49" id="oKI-DR-hVN"/>
+                <constraint firstItem="DYn-s7-gys" firstAttribute="trailing" secondItem="LmL-n4-dWZ" secondAttribute="trailing" constant="-25" id="sT0-Qp-lh2"/>
+                <constraint firstItem="f41-QE-AGc" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="v0F-qL-cX8"/>
+            </constraints>
+            <connections>
+                <outlet property="geniusCode" destination="LmL-n4-dWZ" id="izt-IC-K1e"/>
+                <outlet property="geniusGetCode" destination="DYn-s7-gys" id="h9M-ED-AuL"/>
+                <outlet property="geniusNumber" destination="gnC-ZJ-6v2" id="fpr-J8-Tdb"/>
+                <outlet property="geniusOption" destination="Mt5-Y2-RfB" id="UVV-Xv-PZZ"/>
+            </connections>
+            <point key="canvasLocation" x="46.564885496183201" y="19.718309859154932"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="geniuscheck0" width="16" height="16"/>
+        <image name="geniuscheck1" width="16" height="16"/>
+        <image name="highbg" width="375" height="778"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

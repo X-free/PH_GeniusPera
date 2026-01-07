@@ -1,0 +1,6 @@
+framework module Pods_GeniusPera {
+  umbrella header "Pods-GeniusPera-umbrella.h"
+
+  export *
+  module * { export * }
+}
